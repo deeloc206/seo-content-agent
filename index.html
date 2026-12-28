@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO Content Agent · live demo</title>
+<meta name="description" content="A Claude Code agent that finds SEO topics from Search Console and Ahrefs, drafts posts in your writers' voice, flags AI-sounding and unsourced claims, and prepares carousels, outreach and journalist replies for your approval.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f7f9,#0c0f13);--ink:light-dark(#0f172a,#e8ecf1);--mute:light-dark(#5b6576,#98a2b3);--card:light-dark(#ffffff,#151a21);--line:light-dark(#e3e7ed,#262d37);--soft:light-dark(#f1f4f8,#1c222b);--acc:#a16207;--ok:light-dark(#15803d,#4ade80);--warn:light-dark(#b45309,#fbbf24);--bad:light-dark(#b91c1c,#f87171);--blue:light-dark(#1d4ed8,#93c5fd)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.top{border-bottom:1px solid var(--line);background:var(--card)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;flex-wrap:wrap}
+.brand{font-weight:600;text-decoration:none;display:flex;gap:10px;align-items:center}
+.brand i{width:28px;height:28px;border-radius:8px;background:var(--acc);display:grid;place-items:center;color:#fff;font-style:normal;font-size:15px}
+.links{display:flex;gap:6px;flex-wrap:wrap}.links a{font-size:14px;text-decoration:none;color:var(--mute);padding:8px 10px;border-radius:8px}.links a:hover{background:var(--soft);color:var(--ink)}
+.links a.gh{color:var(--ink);border:1px solid var(--line)}
+.hero{padding-top:44px;padding-bottom:18px}
+.eyebrow{font-size:13px;font-weight:600;color:var(--acc);text-transform:uppercase;letter-spacing:.06em;margin:0 0 8px}
+.hero h1{font-size:clamp(30px,4.6vw,46px);line-height:1.08;letter-spacing:-.02em;margin:0 0 12px;max-width:24ch}
+.hero p.lede{font-size:18px;color:var(--mute);max-width:66ch;margin:0 0 18px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.flow li{font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.flow li b{color:var(--acc);margin-right:6px}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:8px 12px;min-height:40px}
+button:disabled{opacity:.5;cursor:default}
+button.on{border-color:var(--acc);box-shadow:inset 0 -3px 0 var(--acc)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.pri{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:18px}
+h2{font-size:24px;line-height:1.15;margin:0 0 4px;font-weight:600}
+h3{font-size:15px;margin:14px 0 6px;font-weight:600}
+.mute{color:var(--mute)}.small{font-size:13px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.btns{display:flex;gap:6px;flex-wrap:wrap}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px}
+@media(max-width:900px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-block;font-style:normal;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--soft);border:1px solid var(--line);white-space:nowrap}
+.t-ok{background:color-mix(in srgb,var(--ok) 16%,transparent);color:var(--ok);border-color:transparent}
+.t-warn{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn);border-color:transparent}
+.t-bad{background:color-mix(in srgb,var(--bad) 15%,transparent);color:var(--bad);border-color:transparent}
+.t-blue{background:color-mix(in srgb,var(--blue) 16%,transparent);color:var(--blue);border-color:transparent}
+.t-acc{background:var(--acc);color:#fff;border-color:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:500;color:var(--mute)}
+.scroll{overflow-x:auto}
+tr.click{cursor:pointer}tr.click:hover td{background:var(--soft)}tr.sel td{background:var(--soft)}
+.bar{display:inline-block;height:8px;border-radius:4px;background:var(--acc);vertical-align:middle;margin-right:6px}
+tr.detail td{background:var(--soft);font-size:14px}
+.comp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0}
+.comp div{background:var(--card);border-radius:10px;padding:8px}.comp b{display:block;font-size:20px}
+code,.mono{font:13px/1.5 ui-monospace,Menlo,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--soft);padding:10px;border-radius:8px;font:13px/1.5 ui-monospace,Menlo,monospace;margin:0}
+article.doc{font-size:15px;line-height:1.65;max-height:620px;overflow:auto;padding-right:6px}
+article.doc h1{font-size:22px;line-height:1.2}article.doc h2{font-size:18px;margin:16px 0 6px}article.doc h3{font-size:15px;margin:10px 0 4px}article.doc p{margin:0 0 10px}
+article.doc .img{font-size:13px;color:var(--mute);border:1px dashed var(--line);border-radius:8px;padding:8px;margin:0 0 10px}
+mark{border-radius:3px;padding:0 2px;color:inherit}
+mark.ai_tell,mark.banned_phrase{background:color-mix(in srgb,var(--bad) 30%,transparent)}
+mark.unverified_claim{background:color-mix(in srgb,var(--warn) 35%,transparent)}
+mark.passive{background:color-mix(in srgb,var(--blue) 25%,transparent)}
+.legend span{display:inline-flex;gap:4px;align-items:center;font-size:13px;margin-right:12px}
+#flags li{margin:0 0 8px;font-size:14px}#flags{padding-left:18px;max-height:560px;overflow:auto}
+.slides{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.slides img{width:220px;height:auto;border-radius:10px;border:1px solid var(--line);scroll-snap-align:start;flex:none}
+details summary{cursor:pointer;color:var(--mute);font-size:14px}
+.hist{font-size:12px;color:var(--mute);margin:4px 0 0;padding-left:16px}
+.qact{display:flex;gap:6px;flex-wrap:wrap}.qact button{min-height:34px;padding:4px 10px;font-size:13px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;padding:22px 0 10px}
+.feat div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.feat b{display:block;margin-bottom:4px}.feat p{margin:0;color:var(--mute);font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:28px}
+footer .wrap{padding:18px 20px 36px;font-size:14px;color:var(--mute);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.empty{padding:22px;text-align:center;color:var(--mute);background:var(--soft);border-radius:12px}
+.note{font-size:14px;background:var(--soft);border-radius:10px;padding:10px 12px;margin-top:10px}
+.live{border:2px solid var(--acc)}
+.lhead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:10px}
+.lgrid label,.lfull{display:grid;gap:4px;font-size:13px;color:var(--mute)}
+.live input,.live textarea{font:inherit;font-size:14px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px}
+.live textarea{resize:vertical}
+.lbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.lnote{font-size:14px;border-radius:10px;padding:8px 12px;margin:10px 0 0;background:var(--soft)}
+.lnote.warn{background:color-mix(in srgb,var(--warn) 16%,transparent)}
+.who{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin-top:12px;font-size:14px}
+.by-ai{background:#6d28d9;color:#fff;border-color:#6d28d9}.by-code{background:color-mix(in srgb,var(--ok) 16%,transparent);color:var(--ok);border-color:transparent}
+.lpart{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
+.lpart h3{font-size:17px;margin:0 0 4px}
+.ops td{vertical-align:top}.ops button{min-height:34px;padding:4px 10px;font-size:13px;white-space:nowrap}
+.bcard{background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:10px}.bcard h4,.live h4{font-size:14px;margin:12px 0 4px}
+.json{max-height:260px;overflow:auto;font:12px/1.45 ui-monospace,Menlo,monospace;background:var(--soft);padding:10px;border-radius:8px;white-space:pre-wrap}
+.rdoc{white-space:pre-wrap;font-size:14px;line-height:1.65;background:var(--soft);border-radius:10px;padding:12px;max-height:620px;overflow:auto}
+mark.f-ai{background:color-mix(in srgb,var(--bad) 30%,transparent);color:inherit}
+mark.f-claim{background:color-mix(in srgb,var(--warn) 35%,transparent);color:inherit}
+mark.f-passive{background:color-mix(in srgb,var(--blue) 25%,transparent);color:inherit}
+mark.f-long{background:transparent;color:inherit;text-decoration:underline wavy color-mix(in srgb,var(--mute) 70%,transparent)}
+mark.f-claude{color:inherit;background-color:color-mix(in srgb,#6d28d9 14%,transparent);box-shadow:inset 0 -2px 0 #6d28d9}
+mark.f-claude.f-ai,mark.f-claude.f-claim,mark.f-claude.f-passive{box-shadow:inset 0 -2px 0 #6d28d9}
+sup.cnum{font-size:10px;font-weight:700;color:#6d28d9;margin-left:1px}
+.meter{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:10px}
+.meter div{background:var(--soft);border-radius:12px;padding:10px 12px}.meter b{display:block;font-size:22px}.meter span{font-size:13px;color:var(--mute)}
+.flist{padding-left:18px;font-size:14px}.flist li{margin-bottom:6px}
+</style>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<div class="top"><div class="wrap"><a class="brand" href="./"><i>S</i>SEO Content Agent</a><nav class="links" aria-label="Links"><a href="https://deeloc206.github.io/ai-content-agent/">AI Content Agent</a><a href="https://deeloc206.github.io/ai-newsroom-drafts/">AI Newsroom Drafts</a><a class="gh" href="https://github.com/deeloc206/seo-content-agent">View code on GitHub</a></nav></div></div>
+<div class="wrap hero"><p class="eyebrow">Claude Code agent · SEO</p><h1>An SEO agent that does the legwork and waits for your yes</h1>
+<p class="lede">It reads Search Console and Ahrefs, picks the topics worth your time, drafts posts in your writers' voice, flags anything that sounds machine-written or has no source, and prepares Instagram carousels, outreach emails and journalist replies. Nothing goes live until a person approves it.</p>
+<p class="for"><b>For:</b> e-commerce and marketplace teams (this demo: a fictional pre-owned watch marketplace) that want steady SEO output without link schemes or bulk AI content</p>
+<ol class="flow"><li><b>1</b>GSC + Ahrefs exports</li><li><b>2</b>Ranked topics, score explained</li><li><b>3</b>Brief and draft in your voice</li><li><b>4</b>AI-tell and fact check</li><li><b>5</b>Carousel, outreach, journalist replies</li><li><b>6</b>You approve, it exports</li></ol>
+<section class="guide" id="guide" aria-label="Guided demo"></section></div>
+
+<main class="wrap">
+<section class="card live" id="sec-live">
+  <div class="lhead"><div><p class="eyebrow" style="margin:0 0 4px">Try it with your own data</p><h2>Your Search Console export and your draft</h2>
+  <p class="mute small" style="margin:0;max-width:72ch">Your CSV is read and scored in your browser: striking-distance queries, cannibalization and the score formula are plain JavaScript. Only the one query you pick (with its numbers and related queries) goes to Claude for a brief. Drafts get rule checks in code and an editor's notes from Claude that must quote your text.</p></div><div id="seo-mode"></div></div>
+
+  <div class="lpart" id="live-a"><h3>A · Content brief from Search Console</h3>
+  <p class="small mute" style="margin:0">Search Console > Performance > Export > CSV, then use <code>Queries.csv</code> (or a query + page export). Columns can be in any order; CTR like "3.2%" is fine.</p>
+  <div class="lgrid"><label>Search Console export (.csv)<input id="seo-file" type="file" accept=".csv,.tsv,.txt,text/csv"><span id="seo-file-name" class="small">No file chosen</span></label>
+  <label>Brand and niche (sent with the brief request)<textarea id="seo-brand" rows="3" maxlength="600" placeholder="What the site sells or writes about, who reads it"></textarea></label>
+  <label>Brand name (its queries are skipped as navigational)<input id="seo-brandname" maxlength="80" placeholder="e.g. acme"></label>
+  <label>Core terms, comma separated (relevance)<input id="seo-core" maxlength="400" placeholder="leave empty to count every query as relevant"></label>
+  <label>Minimum impressions<input id="seo-minimp" type="number" min="0" value="100"></label>
+  <label>Export covers (months)<input id="seo-months" type="number" min="1" max="16" value="3"></label></div>
+  <div class="lbtns"><button class="pri" id="seo-find" type="button">Find opportunities</button><button id="seo-sample" type="button">Fill with an example</button></div>
+  <div id="seo-notice-a"></div><div id="seo-ops"></div><div id="seo-brief"></div></div>
+
+  <div class="lpart" id="live-b"><h3>B · Review a draft</h3>
+  <label class="lfull">Draft (markdown or plain text, up to 8,000 characters)<textarea id="seo-draft" rows="9" maxlength="8000" placeholder="Paste the post"></textarea></label>
+  <div class="lgrid"><label>Target keyword (optional)<input id="seo-kw" maxlength="100"></label></div>
+  <div class="lbtns"><button class="pri" id="seo-review" type="button">Review draft</button><button id="seo-draft-sample" type="button">Fill with an example</button></div>
+  <div id="seo-notice-b"></div><div id="seo-review-out"></div></div>
+  <p class="mute small" style="margin:12px 0 0">Nothing is stored. Without live AI nothing leaves your browser.</p>
+</section>
+
+<section class="card" id="sec-topics">
+  <div class="row"><div><h2>1 · Topic opportunities</h2><p class="mute small" style="margin:0">From a 90-day Search Console export and Ahrefs keyword and content-gap exports for Second Tick (fictional). Click a row to see how its score was built.</p></div>
+  <button class="pri" id="btn-find" type="button">Find opportunities</button></div>
+  <div class="btns" id="filters" style="margin-top:10px"></div>
+  <div class="scroll" style="margin-top:8px"><table id="topics"><tr><td class="empty">Press "Find opportunities".</td></tr></table></div>
+  <p class="small mute" id="formula"></p>
+</section>
+
+<section class="card" id="sec-brief">
+  <h2>2 · Brief for the top new post</h2><p class="mute small" id="brief-sub" style="margin:0 0 8px"></p>
+  <div class="grid2"><div id="brief-outline"></div><div id="brief-side"></div></div>
+</section>
+
+<section class="card" id="sec-draft">
+  <div class="row"><div><h2>3 · Draft, checked</h2><p class="mute small" style="margin:0">Flags are highlighted in the text. Unverified claims and banned phrases block the post from the queue.</p></div>
+  <div class="btns"><button type="button" id="btn-agent" class="on">Agent's draft</button><button type="button" id="btn-guest">Guest writer's draft</button></div></div>
+  <p class="legend" style="margin:10px 0"><span><mark class="ai_tell">&nbsp;&nbsp;</mark>AI tell / banned</span><span><mark class="unverified_claim">&nbsp;&nbsp;</mark>claim with no source</span><span><mark class="passive">&nbsp;&nbsp;</mark>passive voice</span></p>
+  <div class="grid3"><article class="doc" id="doc"></article><div><div id="draft-stats"></div><ol id="flags"></ol></div></div>
+</section>
+
+<section class="card" id="sec-carousel">
+  <h2>4 · Instagram carousel</h2><p class="mute small" style="margin:0 0 8px">1080×1350 slides rendered with Pillow from the post's sections, plus a caption with at most 5 relevant hashtags.</p>
+  <div class="slides" id="slides"></div>
+  <h3>Caption</h3><pre id="caption"></pre>
+</section>
+
+<section class="grid2">
+  <div class="card" id="sec-outreach"><h2>5 · Backlink prospects</h2><p class="mute small" style="margin:0 0 8px">Sites that link to competitors but not to us. Paid-link sellers, link networks and already-linking sites are dropped, never contacted.</p><div id="prospects"></div><h3>Drafted emails</h3><div id="emails"></div></div>
+  <div class="card" id="sec-haro"><h2>6 · Journalist requests</h2><p class="mute small" style="margin:0 0 8px">Matched to what Second Tick really knows. Requests that are past deadline, too close to it for approval, or ask for credentials we don't have are skipped.</p><div id="haro"></div></div>
+</section>
+
+<section class="card" id="sec-queue">
+  <h2>7 · Approval queue</h2>
+  <p class="mute small" style="margin:0 0 8px">Everything waits here. The agent cannot approve its own work (blocked in code and in <code>.claude/settings.json</code>). Export writes a SvelteKit page only for an approved post. Buttons change this page only; locally you'd run <code>python3 -m tools.cli queue approve &lt;id&gt; --by "Your name"</code>.</p>
+  <div class="scroll"><table id="queue"></table></div>
+  <div id="export"></div>
+</section>
+
+<section class="ba" aria-label="Before and after"><div class="before"><p class="sec-h">Today</p><h2>Without it</h2><ul><li>Hours in GSC and Ahrefs before anyone writes a word</li><li>Posts compete with each other for the same query</li><li>AI drafts read like AI and repeat numbers nobody checked</li></ul></div><div class="after"><p class="sec-h">With this agent</p><h2>With it</h2><ul><li>A ranked list of fixes, refreshes and new posts with the maths shown</li><li>Drafts in your writers' voice, every figure tied to a source</li><li>Carousels, outreach and press replies drafted; you approve each one</li></ul></div></section>
+<section class="how"><p class="sec-h">Setup</p><h2>How it would work at your company</h2><p>The agent lives in a repository your team opens in Claude Code.</p><ol>
+<li><b><i>1</i>Your data</b><span>Search Console and Ahrefs connected through their APIs (or weekly exports), your existing posts, your photo library and a facts file the team maintains.</span></li>
+<li><b><i>2</i>Your voice</b><span>Your writers' samples set the style profile. The voice guide and approval rules sit in CLAUDE.md, where your team can edit them.</span></li>
+<li><b><i>3</i>Your approval</b><span>Every post, carousel, email and press reply goes to a queue (here SQLite; could be Notion, Airtable or GitHub pull requests).</span></li>
+<li><b><i>4</i>Your SvelteKit site</b><span>Approved posts are written to <code>src/routes/blog/&lt;slug&gt;/+page.md</code> and opened as a pull request for your normal deploy.</span></li></ol>
+<p class="need"><b>You will need:</b> Claude Code (or an Anthropic API key for scheduled runs), Search Console access, an Ahrefs API plan or exports, writer samples, and access to the site repository.</p></section>
+<div class="feat"><div><b>Scores you can check</b><p>Each topic shows estimated clicks, intent, difficulty and the exact formula, so you can disagree with a number, not a black box.</p></div><div><b>Real SEO judgement</b><p>Fix cannibalization first, refresh pages in positions 8-20, send transactional queries to category pages, skip replica topics.</p></div><div><b>No link schemes</b><p>Prospects that sell links, belong to networks or look like PBNs are excluded. Outreach offers a useful page, never money or swaps.</p></div><div><b>Stack</b><p>Claude Code (CLAUDE.md, slash commands, permissions), Python tools, Pillow, SQLite, SvelteKit markdown export.</p></div></div>
+</main>
+<footer><div class="wrap"><span>Demo project with fictional data: the brand, competitors, sites, journalists and figures are made up. The agent's draft on this page came from the offline template writer, not from Claude; in use, Claude Code writes the draft from the same brief and the same checks apply.</span><span>Built by Alexandr B.</span></div></footer>
+<script src="site/data.js"></script>
+<script src="live-config.js"></script>
+<script src="live.js"></script>
+<script src="live-samples.js"></script>
+<script src="live-engine.js"></script>
+<script src="live-panel.js"></script>
+<script src="app.js"></script>
+<script>
+window.GUIDE = {
+ intro: "Watch the agent go from raw SEO exports to an approved post on the SvelteKit site, with every step waiting for a person.",
+ end: "That is the whole flow. Click any topic row, flag or queue item to look closer.",
+ endNote: "Everything shown came from running python3 run_demo.py on the sample data.",
+ yours: "#topics",
+ reset: async h => { APP.reset(); SEO_LIVE.reset(); await h.sleep(150); },
+ steps: [
+  { title: "Find topics", doing: "Reading Search Console and Ahrefs\u2026", run: async h => { h.click('#btn-find'); await h.until(() => document.body.dataset.topics === 'yes'); }, show: '#sec-topics', note: "18 actions ranked. First: two of our pages split the query \"rolex submariner price\", so fixing that comes before any new post." },
+  { title: "Why this score", doing: "Opening the top new post\u2026", run: async h => { APP.openTopic('new_post'); await h.sleep(300); }, show: '#sec-topics', note: "Estimated clicks, intent value and keyword difficulty are combined in a formula you can read and change." },
+  { title: "Brief", doing: "Building the brief\u2026", run: async h => { await h.sleep(300); }, show: '#sec-brief', note: "Headings from real questions people search, internal links to related posts, our own photos with alt text, and the facts the draft may use." },
+  { title: "Draft checked", doing: "Checking a guest draft\u2026", run: async h => { APP.showDraft('guest'); await h.sleep(500); }, show: '#sec-draft', note: "A typical AI-written draft: stock phrases, an investment promise and three figures with no source. It cannot enter the queue until they are fixed." },
+  { title: "Agent's own draft", doing: "Switching to the agent's draft\u2026", run: async h => { APP.showDraft('agent'); await h.sleep(300); }, show: '#sec-draft', note: "Written from the brief in the house voice. No blocking flags; every number comes from the facts file." },
+  { title: "Carousel, outreach, press", doing: "Preparing the rest\u2026", run: async h => { await h.sleep(300); }, show: ['#sec-carousel', '#sec-outreach', '#sec-haro'], note: "A 7-slide carousel and caption, three outreach emails to relevant sites, and two journalist replies. Link sellers and impossible requests were skipped." },
+  { title: "You approve, it exports", doing: "Approving the post\u2026", run: async h => { APP.approvePost(); await h.sleep(300); APP.exportPost(); await h.sleep(300); }, show: '#sec-queue', note: "Only after a person approves does the post become a SvelteKit page. Before approval the export is refused." },
+  { title: "Your own data", doing: "Loading a sample export and a draft\u2026", run: async h => { SEO_LIVE.fillA(); h.click('#seo-find'); await h.until(() => document.body.dataset.seoOps === 'yes'); await SEO_LIVE.brief('O02'); SEO_LIVE.fillB(); await SEO_LIVE.review(); }, show: '#sec-live', note: "Upload your own Search Console CSV and paste your own draft here. The table, score and rule checks run as code in your browser; with live AI connected Claude writes the brief for the row you pick and adds editor notes that quote your draft. On this copy you see the template brief and the code checks." }
+ ]
+};
+</script>
+<script src="guide.js"></script>
+</body>
+</html>

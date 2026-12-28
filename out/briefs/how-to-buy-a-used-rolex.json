@@ -1,0 +1,215 @@
+{
+  "topic_id": "T02",
+  "type": "new_post",
+  "intent": "informational",
+  "h1": "How to buy a used Rolex safely: what to check before you pay",
+  "title_tag": "How to buy a used Rolex safely: what to check before you pay",
+  "slug": "how-to-buy-a-used-rolex",
+  "meta_description": "Buying a pre-owned Rolex? The checks our watchmakers run, how to pay safely and what papers to ask for, before you hand over any money.",
+  "primary_keyword": "buying used rolex",
+  "secondary_keywords": [
+    "how to buy a used rolex",
+    "is it safe to buy a used rolex",
+    "what to check when buying a used rolex"
+  ],
+  "word_count_target": [
+    1400,
+    1900
+  ],
+  "serp_features": [
+    "featured snippet",
+    "people also ask",
+    "video"
+  ],
+  "outline": [
+    {
+      "h2": "How to buy a used Rolex",
+      "h3": [],
+      "facts": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    {
+      "h2": "Is it safe to buy a used Rolex?",
+      "h3": [],
+      "facts": [
+        "F2",
+        "F3",
+        "F4"
+      ]
+    },
+    {
+      "h2": "What to check when buying a used Rolex",
+      "h3": [
+        "Serial number and rehaut engraving",
+        "Box, papers and the warranty card",
+        "Service history",
+        "Replaced or undisclosed parts",
+        "Bracelet stretch and case condition"
+      ],
+      "facts": [
+        "F1",
+        "F5",
+        "F7"
+      ]
+    },
+    {
+      "h2": "Dealer, marketplace or private seller?",
+      "h3": [],
+      "facts": [
+        "F3",
+        "F4",
+        "F2"
+      ]
+    },
+    {
+      "h2": "Price: what a fair deal looks like",
+      "h3": [],
+      "facts": [
+        "F6",
+        "F5"
+      ]
+    }
+  ],
+  "faqs": [
+    "Do I need the original box and papers?",
+    "Can I return a watch if it isn't what I expected?",
+    "What does a full set mean?"
+  ],
+  "entities": [
+    "bracelet stretch",
+    "escrow",
+    "reference number",
+    "rehaut",
+    "rolex",
+    "service history",
+    "warranty card"
+  ],
+  "internal_links": [
+    {
+      "url": "/blog/rolex-submariner-buying-guide",
+      "anchor": "rolex submariner buying guide",
+      "score": 0.214
+    },
+    {
+      "url": "/blog/how-to-spot-a-fake-rolex",
+      "anchor": "how to spot a fake rolex",
+      "score": 0.125
+    }
+  ],
+  "cannibalization_risk": [],
+  "images": [
+    {
+      "file": "img/inspection-bench-loupe.jpg",
+      "alt": "Watchmaker inspecting a Rolex movement with a loupe at the Second Tick workshop",
+      "tags": [
+        "inspection",
+        "authentic",
+        "buying",
+        "rolex"
+      ],
+      "credit": "Second Tick photo library"
+    },
+    {
+      "file": "img/rehaut-serial-closeup.jpg",
+      "alt": "Close-up of the engraved serial number on a Rolex rehaut",
+      "tags": [
+        "serial",
+        "authentic",
+        "rolex"
+      ],
+      "credit": "Second Tick photo library"
+    },
+    {
+      "file": "img/box-and-papers-set.jpg",
+      "alt": "Pre-owned Submariner with its original box, warranty card and booklets",
+      "tags": [
+        "papers",
+        "box",
+        "buying"
+      ],
+      "credit": "Second Tick photo library"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "Every watch sold on Second Tick is inspected by an in-house watchmaker before it ships.",
+      "source": "Second Tick inspection policy (internal, 2026)",
+      "tags": [
+        "inspection",
+        "authentic",
+        "buying"
+      ]
+    },
+    {
+      "id": "F2",
+      "claim": "Second Tick gives a 24-month warranty on every watch it sells.",
+      "source": "secondtick.example/warranty",
+      "tags": [
+        "warranty",
+        "buying"
+      ]
+    },
+    {
+      "id": "F3",
+      "claim": "Second Tick holds the buyer's payment in escrow until the buyer confirms the watch matches the listing.",
+      "source": "secondtick.example/how-it-works",
+      "tags": [
+        "escrow",
+        "safe",
+        "buying"
+      ]
+    },
+    {
+      "id": "F4",
+      "claim": "Buyers can return a watch within 14 days of delivery.",
+      "source": "secondtick.example/returns",
+      "tags": [
+        "returns",
+        "safe",
+        "buying"
+      ]
+    },
+    {
+      "id": "F5",
+      "claim": "In Q4 2026, 38% of Rolex watches sold on Second Tick came with the original box and papers.",
+      "source": "Second Tick sales data, Q4 2026 (internal)",
+      "tags": [
+        "papers",
+        "box",
+        "market",
+        "buying"
+      ]
+    },
+    {
+      "id": "F6",
+      "claim": "The median sale price of a Rolex Submariner Date 126610LN on Second Tick in Q4 2026 was £11,400.",
+      "source": "Second Tick sales data, Q4 2026 (internal)",
+      "tags": [
+        "price",
+        "submariner",
+        "market"
+      ]
+    },
+    {
+      "id": "F7",
+      "claim": "Rolex watches made since around 2008 carry the serial number engraved on the rehaut, the inner ring between the dial and the crystal.",
+      "source": "Second Tick authentication handbook (internal)",
+      "tags": [
+        "serial",
+        "authentic",
+        "rolex",
+        "buying"
+      ]
+    }
+  ],
+  "notes": [
+    "Answer the main question in the first 100 words (featured snippet in the SERP).",
+    "Use FAQ headings for the 'people also ask' questions; add FAQ structured data on export.",
+    "Every number, price or claim must come from the facts list or a cited source.",
+    "No investment language: never say a watch will rise in value."
+  ]
+}

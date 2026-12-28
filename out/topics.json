@@ -1,0 +1,613 @@
+{
+  "topics": [
+    {
+      "type": "fix_cannibalization",
+      "keyword": "rolex submariner price",
+      "intent": "commercial",
+      "page": "/blog/rolex-submariner-buying-guide",
+      "est_monthly_clicks": 478,
+      "metrics": {
+        "impressions_90d": 13900,
+        "position": 12.2,
+        "pages": [
+          {
+            "page": "/blog/rolex-submariner-buying-guide",
+            "impressions": 9800,
+            "clicks": 60,
+            "position": 11.4,
+            "share": 0.705
+          },
+          {
+            "page": "/blog/rolex-as-an-investment",
+            "impressions": 4100,
+            "clicks": 35,
+            "position": 14.2,
+            "share": 0.295
+          }
+        ]
+      },
+      "action": "Make /blog/rolex-submariner-buying-guide the one page for \"rolex submariner price\". On /blog/rolex-as-an-investment: drop the query from the title and headings, keep one contextual link to the primary page with this anchor. Merge and 301 only if the pages answer the same need.",
+      "components": {
+        "demand": 0.939,
+        "value": 1.0,
+        "ease": 0.8
+      },
+      "score": 92,
+      "formula": "100 x (0.50 x 0.94 + 0.25 x 1.00 + 0.25 x 0.80) = 92",
+      "id": "T01"
+    },
+    {
+      "type": "new_post",
+      "keyword": "buying used rolex",
+      "intent": "informational",
+      "page": null,
+      "est_monthly_clicks": 715,
+      "metrics": {
+        "group_volume": 6500,
+        "kd": 9,
+        "keywords": [
+          {
+            "keyword": "buying used rolex",
+            "volume": 2900,
+            "kd": 14
+          },
+          {
+            "keyword": "how to buy a used rolex",
+            "volume": 1600,
+            "kd": 12
+          },
+          {
+            "keyword": "is it safe to buy a used rolex",
+            "volume": 1300,
+            "kd": 6
+          },
+          {
+            "keyword": "what to check when buying a used rolex",
+            "volume": 700,
+            "kd": 5
+          }
+        ],
+        "competitor_best_position": 2,
+        "serp_features": [
+          "featured snippet",
+          "people also ask",
+          "video"
+        ],
+        "target_position": 3
+      },
+      "action": "New post targeting \"buying used rolex\" plus 3 related keyword(s); competitors rank from position 2.",
+      "components": {
+        "demand": 1.0,
+        "value": 0.7,
+        "ease": 0.91
+      },
+      "score": 90,
+      "formula": "100 x (0.50 x 1.00 + 0.25 x 0.70 + 0.25 x 0.91) = 90",
+      "id": "T02"
+    },
+    {
+      "type": "new_post",
+      "keyword": "tudor black bay 58 review",
+      "intent": "commercial",
+      "page": null,
+      "est_monthly_clicks": 273,
+      "metrics": {
+        "group_volume": 4400,
+        "kd": 20,
+        "keywords": [
+          {
+            "keyword": "tudor black bay 58 review",
+            "volume": 4400,
+            "kd": 20
+          }
+        ],
+        "competitor_best_position": 3,
+        "serp_features": [
+          "video"
+        ],
+        "target_position": 5,
+        "gsc_impressions_90d": 2600,
+        "gsc_position": 18.2
+      },
+      "action": "New post targeting \"tudor black bay 58 review\" plus 0 related keyword(s); competitors rank from position 3.",
+      "components": {
+        "demand": 0.854,
+        "value": 1.0,
+        "ease": 0.8
+      },
+      "score": 88,
+      "formula": "100 x (0.50 x 0.85 + 0.25 x 1.00 + 0.25 x 0.80) = 88",
+      "id": "T03"
+    },
+    {
+      "type": "new_post",
+      "keyword": "grand seiko vs rolex",
+      "intent": "commercial",
+      "page": null,
+      "est_monthly_clicks": 187,
+      "metrics": {
+        "group_volume": 1700,
+        "kd": 16,
+        "keywords": [
+          {
+            "keyword": "grand seiko vs rolex",
+            "volume": 1700,
+            "kd": 16
+          }
+        ],
+        "competitor_best_position": 6,
+        "serp_features": [
+          "people also ask",
+          "video"
+        ],
+        "target_position": 3
+      },
+      "action": "New post targeting \"grand seiko vs rolex\" plus 0 related keyword(s); competitors rank from position 6.",
+      "components": {
+        "demand": 0.797,
+        "value": 1.0,
+        "ease": 0.84
+      },
+      "score": 86,
+      "formula": "100 x (0.50 x 0.80 + 0.25 x 1.00 + 0.25 x 0.84) = 86",
+      "id": "T04"
+    },
+    {
+      "type": "refresh",
+      "keyword": "rolex service cost",
+      "intent": "commercial",
+      "page": "/blog/watch-servicing-cost",
+      "est_monthly_clicks": 177,
+      "metrics": {
+        "impressions_90d": 5100,
+        "clicks_90d": 30,
+        "position": 10.9,
+        "ctr": 0.0059
+      },
+      "action": "Update /blog/watch-servicing-cost: add a section that answers \"rolex service cost\" directly, use the phrase in an H2 and the title tag if it fits, and add 2-3 internal links to the page with this anchor.",
+      "components": {
+        "demand": 0.788,
+        "value": 1.0,
+        "ease": 0.88
+      },
+      "score": 86,
+      "formula": "100 x (0.50 x 0.79 + 0.25 x 1.00 + 0.25 x 0.88) = 86",
+      "id": "T05"
+    },
+    {
+      "type": "refresh",
+      "keyword": "fake rolex vs real",
+      "intent": "commercial",
+      "page": "/blog/how-to-spot-a-fake-rolex",
+      "est_monthly_clicks": 130,
+      "metrics": {
+        "impressions_90d": 3900,
+        "clicks_90d": 40,
+        "position": 9.6,
+        "ctr": 0.0103
+      },
+      "action": "Update /blog/how-to-spot-a-fake-rolex: add a section that answers \"fake rolex vs real\" directly, use the phrase in an H2 and the title tag if it fits, and add 2-3 internal links to the page with this anchor.",
+      "components": {
+        "demand": 0.742,
+        "value": 1.0,
+        "ease": 0.93
+      },
+      "score": 85,
+      "formula": "100 x (0.50 x 0.74 + 0.25 x 1.00 + 0.25 x 0.93) = 85",
+      "id": "T06"
+    },
+    {
+      "type": "new_post",
+      "keyword": "omega seamaster vs rolex submariner",
+      "intent": "commercial",
+      "page": null,
+      "est_monthly_clicks": 198,
+      "metrics": {
+        "group_volume": 3200,
+        "kd": 21,
+        "keywords": [
+          {
+            "keyword": "omega seamaster vs rolex submariner",
+            "volume": 3200,
+            "kd": 21
+          }
+        ],
+        "competitor_best_position": 5,
+        "serp_features": [
+          "video"
+        ],
+        "target_position": 5
+      },
+      "action": "New post targeting \"omega seamaster vs rolex submariner\" plus 0 related keyword(s); competitors rank from position 5.",
+      "components": {
+        "demand": 0.805,
+        "value": 1.0,
+        "ease": 0.79
+      },
+      "score": 85,
+      "formula": "100 x (0.50 x 0.81 + 0.25 x 1.00 + 0.25 x 0.79) = 85",
+      "id": "T07"
+    },
+    {
+      "type": "new_post",
+      "keyword": "should you polish a watch",
+      "intent": "informational",
+      "page": null,
+      "est_monthly_clicks": 220,
+      "metrics": {
+        "group_volume": 2000,
+        "kd": 4,
+        "keywords": [
+          {
+            "keyword": "should you polish a watch",
+            "volume": 1100,
+            "kd": 5
+          },
+          {
+            "keyword": "watch polishing good or bad",
+            "volume": 900,
+            "kd": 4
+          }
+        ],
+        "competitor_best_position": 4,
+        "serp_features": [
+          "people also ask"
+        ],
+        "target_position": 3
+      },
+      "action": "New post targeting \"should you polish a watch\" plus 1 related keyword(s); competitors rank from position 4.",
+      "components": {
+        "demand": 0.821,
+        "value": 0.7,
+        "ease": 0.96
+      },
+      "score": 83,
+      "formula": "100 x (0.50 x 0.82 + 0.25 x 0.70 + 0.25 x 0.96) = 83",
+      "id": "T08"
+    },
+    {
+      "type": "new_post",
+      "keyword": "rolex waiting list",
+      "intent": "informational",
+      "page": null,
+      "est_monthly_clicks": 502,
+      "metrics": {
+        "group_volume": 8100,
+        "kd": 30,
+        "keywords": [
+          {
+            "keyword": "rolex waiting list",
+            "volume": 8100,
+            "kd": 30
+          }
+        ],
+        "competitor_best_position": 4,
+        "serp_features": [
+          "people also ask",
+          "top stories"
+        ],
+        "target_position": 5
+      },
+      "action": "New post targeting \"rolex waiting list\" plus 0 related keyword(s); competitors rank from position 4.",
+      "components": {
+        "demand": 0.946,
+        "value": 0.7,
+        "ease": 0.7
+      },
+      "score": 82,
+      "formula": "100 x (0.50 x 0.95 + 0.25 x 0.70 + 0.25 x 0.70) = 82",
+      "id": "T09"
+    },
+    {
+      "type": "new_post",
+      "keyword": "cartier tank sizes",
+      "intent": "informational",
+      "page": null,
+      "est_monthly_clicks": 231,
+      "metrics": {
+        "group_volume": 2100,
+        "kd": 11,
+        "keywords": [
+          {
+            "keyword": "cartier tank sizes",
+            "volume": 2100,
+            "kd": 11
+          }
+        ],
+        "competitor_best_position": 3,
+        "serp_features": [
+          "images",
+          "people also ask"
+        ],
+        "target_position": 3
+      },
+      "action": "New post targeting \"cartier tank sizes\" plus 0 related keyword(s); competitors rank from position 3.",
+      "components": {
+        "demand": 0.829,
+        "value": 0.7,
+        "ease": 0.89
+      },
+      "score": 81,
+      "formula": "100 x (0.50 x 0.83 + 0.25 x 0.70 + 0.25 x 0.89) = 81",
+      "id": "T10"
+    },
+    {
+      "type": "new_post",
+      "keyword": "rolex datejust buying guide",
+      "intent": "informational",
+      "page": null,
+      "est_monthly_clicks": 264,
+      "metrics": {
+        "group_volume": 2400,
+        "kd": 18,
+        "keywords": [
+          {
+            "keyword": "rolex datejust buying guide",
+            "volume": 2400,
+            "kd": 18
+          }
+        ],
+        "competitor_best_position": 4,
+        "serp_features": [
+          "people also ask"
+        ],
+        "target_position": 3
+      },
+      "action": "New post targeting \"rolex datejust buying guide\" plus 0 related keyword(s); competitors rank from position 4.",
+      "components": {
+        "demand": 0.849,
+        "value": 0.7,
+        "ease": 0.82
+      },
+      "score": 80,
+      "formula": "100 x (0.50 x 0.85 + 0.25 x 0.70 + 0.25 x 0.82) = 80",
+      "id": "T11"
+    },
+    {
+      "type": "landing_page",
+      "keyword": "used rolex for sale",
+      "intent": "transactional",
+      "page": null,
+      "est_monthly_clicks": 434,
+      "metrics": {
+        "group_volume": 14000,
+        "kd": 55,
+        "keywords": [
+          {
+            "keyword": "used rolex for sale",
+            "volume": 14000,
+            "kd": 55
+          }
+        ],
+        "competitor_best_position": 1,
+        "serp_features": [
+          "local pack",
+          "shopping"
+        ],
+        "target_position": 8
+      },
+      "action": "Transactional intent: build or improve a category page with live listings; a blog post will not rank for this.",
+      "components": {
+        "demand": 0.924,
+        "value": 0.9,
+        "ease": 0.45
+      },
+      "score": 80,
+      "formula": "100 x (0.50 x 0.92 + 0.25 x 0.90 + 0.25 x 0.45) = 80",
+      "id": "T12"
+    },
+    {
+      "type": "refresh",
+      "keyword": "used submariner price",
+      "intent": "commercial",
+      "page": "/blog/rolex-submariner-buying-guide",
+      "est_monthly_clicks": 70,
+      "metrics": {
+        "impressions_90d": 2100,
+        "clicks_90d": 22,
+        "position": 12.8,
+        "ctr": 0.0105
+      },
+      "action": "Update /blog/rolex-submariner-buying-guide: add a section that answers \"used submariner price\" directly, use the phrase in an H2 and the title tag if it fits, and add 2-3 internal links to the page with this anchor.",
+      "components": {
+        "demand": 0.648,
+        "value": 1.0,
+        "ease": 0.8
+      },
+      "score": 77,
+      "formula": "100 x (0.50 x 0.65 + 0.25 x 1.00 + 0.25 x 0.80) = 77",
+      "id": "T13"
+    },
+    {
+      "type": "refresh",
+      "keyword": "speedmaster professional vs reduced",
+      "intent": "commercial",
+      "page": "/blog/omega-speedmaster-models-explained",
+      "est_monthly_clicks": 64,
+      "metrics": {
+        "impressions_90d": 1900,
+        "clicks_90d": 18,
+        "position": 13.5,
+        "ctr": 0.0095
+      },
+      "action": "Update /blog/omega-speedmaster-models-explained: add a section that answers \"speedmaster professional vs reduced\" directly, use the phrase in an H2 and the title tag if it fits, and add 2-3 internal links to the page with this anchor.",
+      "components": {
+        "demand": 0.635,
+        "value": 1.0,
+        "ease": 0.77
+      },
+      "score": 76,
+      "formula": "100 x (0.50 x 0.64 + 0.25 x 1.00 + 0.25 x 0.77) = 76",
+      "id": "T14"
+    },
+    {
+      "type": "refresh",
+      "keyword": "rolex serial number lookup",
+      "intent": "informational",
+      "page": "/blog/how-to-spot-a-fake-rolex",
+      "est_monthly_clicks": 219,
+      "metrics": {
+        "impressions_90d": 6200,
+        "clicks_90d": 25,
+        "position": 16.3,
+        "ctr": 0.004
+      },
+      "action": "Update /blog/how-to-spot-a-fake-rolex: add a section that answers \"rolex serial number lookup\" directly, use the phrase in an H2 and the title tag if it fits, and add 2-3 internal links to the page with this anchor.",
+      "components": {
+        "demand": 0.82,
+        "value": 0.7,
+        "ease": 0.65
+      },
+      "score": 75,
+      "formula": "100 x (0.50 x 0.82 + 0.25 x 0.70 + 0.25 x 0.65) = 75",
+      "id": "T15"
+    },
+    {
+      "type": "refresh",
+      "keyword": "full set watch meaning",
+      "intent": "informational",
+      "page": "/blog/box-and-papers-explained",
+      "est_monthly_clicks": 45,
+      "metrics": {
+        "impressions_90d": 1320,
+        "clicks_90d": 11,
+        "position": 10.3,
+        "ctr": 0.0083
+      },
+      "action": "Update /blog/box-and-papers-explained: add a section that answers \"full set watch meaning\" directly, use the phrase in an H2 and the title tag if it fits, and add 2-3 internal links to the page with this anchor.",
+      "components": {
+        "demand": 0.582,
+        "value": 0.7,
+        "ease": 0.9
+      },
+      "score": 69,
+      "formula": "100 x (0.50 x 0.58 + 0.25 x 0.70 + 0.25 x 0.90) = 69",
+      "id": "T16"
+    },
+    {
+      "type": "refresh",
+      "keyword": "how often to service a watch",
+      "intent": "informational",
+      "page": "/blog/watch-servicing-cost",
+      "est_monthly_clicks": 84,
+      "metrics": {
+        "impressions_90d": 2400,
+        "clicks_90d": 12,
+        "position": 15.7,
+        "ctr": 0.005
+      },
+      "action": "Update /blog/watch-servicing-cost: add a section that answers \"how often to service a watch\" directly, use the phrase in an H2 and the title tag if it fits, and add 2-3 internal links to the page with this anchor.",
+      "components": {
+        "demand": 0.676,
+        "value": 0.7,
+        "ease": 0.68
+      },
+      "score": 68,
+      "formula": "100 x (0.50 x 0.68 + 0.25 x 0.70 + 0.25 x 0.68) = 68",
+      "id": "T17"
+    },
+    {
+      "type": "refresh",
+      "keyword": "do watch papers matter",
+      "intent": "informational",
+      "page": "/blog/box-and-papers-explained",
+      "est_monthly_clicks": 31,
+      "metrics": {
+        "impressions_90d": 900,
+        "clicks_90d": 6,
+        "position": 12.1,
+        "ctr": 0.0067
+      },
+      "action": "Update /blog/box-and-papers-explained: add a section that answers \"do watch papers matter\" directly, use the phrase in an H2 and the title tag if it fits, and add 2-3 internal links to the page with this anchor.",
+      "components": {
+        "demand": 0.527,
+        "value": 0.7,
+        "ease": 0.83
+      },
+      "score": 65,
+      "formula": "100 x (0.50 x 0.53 + 0.25 x 0.70 + 0.25 x 0.83) = 65",
+      "id": "T18"
+    }
+  ],
+  "skipped": [
+    {
+      "keyword": "cheap replica rolex",
+      "reason": "blocked term (brand safety)"
+    }
+  ],
+  "cannibalization": [
+    {
+      "query": "rolex submariner price",
+      "impressions": 13900,
+      "position": 12.2,
+      "ctr": 0.006834532374100719,
+      "primary": "/blog/rolex-submariner-buying-guide",
+      "secondary": [
+        "/blog/rolex-as-an-investment"
+      ],
+      "pages": [
+        {
+          "page": "/blog/rolex-submariner-buying-guide",
+          "impressions": 9800,
+          "clicks": 60,
+          "position": 11.4,
+          "share": 0.705
+        },
+        {
+          "page": "/blog/rolex-as-an-investment",
+          "impressions": 4100,
+          "clicks": 35,
+          "position": 14.2,
+          "share": 0.295
+        }
+      ]
+    }
+  ],
+  "striking_distance": [
+    {
+      "query": "used submariner price",
+      "position": 12.8,
+      "impressions": 2100
+    },
+    {
+      "query": "fake rolex vs real",
+      "position": 9.6,
+      "impressions": 3900
+    },
+    {
+      "query": "rolex serial number lookup",
+      "position": 16.3,
+      "impressions": 6200
+    },
+    {
+      "query": "speedmaster professional vs reduced",
+      "position": 13.5,
+      "impressions": 1900
+    },
+    {
+      "query": "rolex service cost",
+      "position": 10.9,
+      "impressions": 5100
+    },
+    {
+      "query": "how often to service a watch",
+      "position": 15.7,
+      "impressions": 2400
+    },
+    {
+      "query": "tudor black bay 58 review",
+      "position": 18.2,
+      "impressions": 2600
+    },
+    {
+      "query": "do watch papers matter",
+      "position": 12.1,
+      "impressions": 900
+    },
+    {
+      "query": "full set watch meaning",
+      "position": 10.3,
+      "impressions": 1320
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Second Tick",
+  "domain": "secondtick.example",
+  "description": "Fictional UK marketplace for pre-owned watches. Every watch is inspected by an in-house watchmaker before it ships.",
+  "competitors": ["horologyhub.example", "tickertrade.example"],
+  "core_terms": ["rolex", "omega", "tudor", "cartier", "seiko", "grand seiko", "speedmaster", "submariner", "datejust", "seamaster", "black bay",
+                 "watch", "watches", "used", "pre-owned", "second-hand", "buying", "servicing", "service", "authentic", "fake", "papers", "polish"],
+  "blocked_terms": ["replica", "fake for sale", "cheap copy", "counterfeit for sale"],
+  "navigational_terms": ["second tick", "tickertrade", "horologyhub", "login", "near me"],
+  "spokesperson": {"name": "Daniel Price", "title": "Head Watchmaker, Second Tick",
+                    "bio": "Daniel Price leads the inspection workshop at Second Tick and has serviced and authenticated mechanical watches for 19 years."},
+  "expertise": [
+    {"area": "authentication", "terms": ["genuine", "authentic", "authenticate", "fake", "counterfeit", "red flags", "inspect", "inspection"]},
+    {"area": "pre-owned market data", "terms": ["pre-owned", "second-hand", "market", "prices", "demand", "buyer", "marketplace", "data"]},
+    {"area": "servicing", "terms": ["service", "servicing", "watchmaker", "mechanical", "movement"]},
+    {"area": "buying advice", "terms": ["buy", "buying", "buyers", "choose", "box and papers"]}
+  ],
+  "cannot_claim": ["certified financial adviser", "fca regulated", "jeweller", "ring designer"],
+  "outreach_sender": {"name": "Hannah Reyes", "title": "Content Lead", "email": "hannah@secondtick.example"},
+  "assets_for_outreach": [
+    {"title": "How to buy a used Rolex safely: what to check before you pay", "url": "https://secondtick.example/blog/how-to-buy-a-used-rolex", "fits": ["buying", "first", "pre-owned", "resource", "authenticat"]},
+    {"title": "Pre-owned watch price index, Q4 2026", "url": "https://secondtick.example/data/price-index-q4-2026", "fits": ["news", "market", "prices", "gift", "deals"]}
+  ],
+  "hashtags": ["#preownedwatches", "#rolex", "#watchcollector", "#secondtick", "#watchbuyingguide", "#luxurywatches"],
+  "max_hashtags": 5
+}

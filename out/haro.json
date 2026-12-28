@@ -1,0 +1,104 @@
+[
+  {
+    "id": "q-101",
+    "outlet": "The Weekend Ledger",
+    "journalist": "R. Okafor",
+    "topic": "Luxury goods",
+    "query": "How can buyers tell whether a second-hand luxury watch is genuine? Looking for experts who authenticate watches to share the checks they do and the red flags they see.",
+    "requirements": "Experts who inspect or authenticate pre-owned watches. Name, title and company.",
+    "deadline": "2026-12-27T18:00:00+00:00",
+    "status": "draft",
+    "reason": "",
+    "area": "authentication",
+    "hours_left": 30.0,
+    "match_terms": 4,
+    "reply": {
+      "subject": "The Weekend Ledger: comment from Daniel Price (Second Tick)",
+      "body": "Hi R. Okafor,\n\nRe: How can buyers tell whether a second-hand luxury watch is genuine? Looking for experts who\n\nDaniel Price, Head Watchmaker, Second Tick, can comment. Three points you're welcome to quote:\n\n1. Rolex watches made since around 2008 carry the serial number engraved on the rehaut, the inner ring between the dial and the crystal.\n2. In 2026 our watchmakers rejected 1 in 9 watches offered to Second Tick, most often for replaced parts that the seller had not disclosed.\n3. Every watch sold on Second Tick is inspected by an in-house watchmaker before it ships.\n\nAbout Daniel: Daniel Price leads the inspection workshop at Second Tick and has serviced and authenticated mechanical watches for 19 years.\nHappy to answer follow-ups before your deadline (2026-12-27 18:00 UTC).\n\nHannah Reyes, Second Tick",
+      "sources": [
+        "F7: Second Tick authentication handbook (internal)",
+        "F8: Second Tick inspection log, 2026 (internal)",
+        "F1: Second Tick inspection policy (internal, 2026)"
+      ],
+      "words": 133
+    },
+    "queue_id": 6
+  },
+  {
+    "id": "q-106",
+    "outlet": "Retail Week Review",
+    "journalist": "A. Novak",
+    "topic": "Retail",
+    "query": "How did the pre-owned watch market change in 2026? Looking for marketplaces with data on prices, demand and buyer behaviour.",
+    "requirements": "Marketplaces or dealers with their own sales data.",
+    "deadline": "2027-01-05T17:00:00+00:00",
+    "status": "draft",
+    "reason": "",
+    "area": "pre-owned market data",
+    "hours_left": 245.0,
+    "match_terms": 7,
+    "reply": {
+      "subject": "Retail Week Review: comment from Daniel Price (Second Tick)",
+      "body": "Hi A. Novak,\n\nRe: How did the pre-owned watch market change in 2026? Looking for marketplaces with data on p\n\nDaniel Price, Head Watchmaker, Second Tick, can comment. Three points you're welcome to quote:\n\n1. In Q4 2026, 38% of Rolex watches sold on Second Tick came with the original box and papers.\n2. The median sale price of a Rolex Submariner Date 126610LN on Second Tick in Q4 2026 was £11,400.\n3. In 2026 our watchmakers rejected 1 in 9 watches offered to Second Tick, most often for replaced parts that the seller had not disclosed.\n\nAbout Daniel: Daniel Price leads the inspection workshop at Second Tick and has serviced and authenticated mechanical watches for 19 years.\nHappy to answer follow-ups before your deadline (2027-01-05 17:00 UTC).\n\nHannah Reyes, Second Tick",
+      "sources": [
+        "F5: Second Tick sales data, Q4 2026 (internal)",
+        "F6: Second Tick sales data, Q4 2026 (internal)",
+        "F8: Second Tick inspection log, 2026 (internal)"
+      ],
+      "words": 132
+    },
+    "queue_id": 7
+  },
+  {
+    "id": "q-104",
+    "outlet": "Home & Hobby",
+    "journalist": "T. Brandt",
+    "topic": "Hobbies",
+    "query": "What does a watch service involve and how often should a mechanical watch be serviced? Need a watchmaker.",
+    "requirements": "Watchmakers or service centres.",
+    "deadline": "2026-12-26T09:00:00+00:00",
+    "status": "skipped",
+    "reason": "deadline passed",
+    "area": null,
+    "hours_left": -3.0
+  },
+  {
+    "id": "q-105",
+    "outlet": "Gift Hound",
+    "journalist": "P. Ward",
+    "topic": "Shopping",
+    "query": "Last-minute gift guide: best pre-owned watches under 1,000 pounds.",
+    "requirements": "Retailers of watches.",
+    "deadline": "2026-12-26T14:00:00+00:00",
+    "status": "skipped",
+    "reason": "only 2.0 h left; replies need at least 6 h for approval",
+    "area": null,
+    "hours_left": 2.0
+  },
+  {
+    "id": "q-102",
+    "outlet": "Money Matters Monthly",
+    "journalist": "J. Lindqvist",
+    "topic": "Personal finance",
+    "query": "Are luxury watches a good investment in 2027? Seeking comment on returns compared with stocks.",
+    "requirements": "Must be a certified financial adviser (FCA regulated).",
+    "deadline": "2027-01-03T12:00:00+00:00",
+    "status": "skipped",
+    "reason": "requirement we don't meet: certified financial adviser",
+    "area": null,
+    "hours_left": 192.0
+  },
+  {
+    "id": "q-103",
+    "outlet": "Bridal Today",
+    "journalist": "S. Mehta",
+    "topic": "Weddings",
+    "query": "Engagement ring trends for 2027: what are couples choosing?",
+    "requirements": "Jewellers and ring designers.",
+    "deadline": "2027-01-08T09:00:00+00:00",
+    "status": "skipped",
+    "reason": "requirement we don't meet: jeweller",
+    "area": null,
+    "hours_left": 309.0
+  }
+]

@@ -1,0 +1,11 @@
+domain,dr,monthly_traffic,topic,page_url,page_title,contact_role,links_to_competitors,outbound_links_per_page,notes
+watchjournal-weekly.example,58,41000,watch news,https://watchjournal-weekly.example/resources/buying-pre-owned,Where to buy a pre-owned watch: our resource list,Editor,2,22,
+gentlemans-almanac.example,64,120000,menswear,https://gentlemans-almanac.example/style/first-luxury-watch,Buying your first luxury watch,Style editor,1,35,
+horology-forum.example,52,30000,watch forum,https://horology-forum.example/guides/authentication,Community guide to authenticating watches,Moderator team,3,40,
+vintage-dial-club.example,38,9000,vintage watches,https://vintage-dial-club.example/links,Useful links for collectors,Club secretary,2,18,
+style-daily.example,70,300000,lifestyle,https://style-daily.example/gifts/watches,The watch gift guide,Commerce editor,0,60,
+timepiece-review.example,47,15000,watch reviews,https://timepiece-review.example/where-to-buy-pre-owned,Where to buy pre-owned,Editor,2,25,
+luxury-casino-tips.example,61,900,casino,https://luxury-casino-tips.example/luxury,Luxury lifestyle tips,Sales,3,90,sponsored posts from $150
+best-watch-deals-2026.example,55,300,deals,https://best-watch-deals-2026.example/write-for-us,Write for us,Owner,4,140,guest post price list on request
+link-network-hub.example,50,120,general,https://link-network-hub.example/watches,Watches,Owner,5,110,part of a network of 40 sites
+crypto-gadget-news.example,45,2200,crypto,https://crypto-gadget-news.example/watch,Smart watch news,Editor,0,30,

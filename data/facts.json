@@ -1,0 +1,11 @@
+[
+ {"id": "F1", "claim": "Every watch sold on Second Tick is inspected by an in-house watchmaker before it ships.", "source": "Second Tick inspection policy (internal, 2026)", "tags": ["inspection", "authentic", "buying"]},
+ {"id": "F2", "claim": "Second Tick gives a 24-month warranty on every watch it sells.", "source": "secondtick.example/warranty", "tags": ["warranty", "buying"]},
+ {"id": "F3", "claim": "Second Tick holds the buyer's payment in escrow until the buyer confirms the watch matches the listing.", "source": "secondtick.example/how-it-works", "tags": ["escrow", "safe", "buying"]},
+ {"id": "F4", "claim": "Buyers can return a watch within 14 days of delivery.", "source": "secondtick.example/returns", "tags": ["returns", "safe", "buying"]},
+ {"id": "F5", "claim": "In Q4 2026, 38% of Rolex watches sold on Second Tick came with the original box and papers.", "source": "Second Tick sales data, Q4 2026 (internal)", "tags": ["papers", "box", "market", "buying"]},
+ {"id": "F6", "claim": "The median sale price of a Rolex Submariner Date 126610LN on Second Tick in Q4 2026 was £11,400.", "source": "Second Tick sales data, Q4 2026 (internal)", "tags": ["price", "submariner", "market"]},
+ {"id": "F7", "claim": "Rolex watches made since around 2008 carry the serial number engraved on the rehaut, the inner ring between the dial and the crystal.", "source": "Second Tick authentication handbook (internal)", "tags": ["serial", "authentic", "rolex", "buying"]},
+ {"id": "F8", "claim": "In 2026 our watchmakers rejected 1 in 9 watches offered to Second Tick, most often for replaced parts that the seller had not disclosed.", "source": "Second Tick inspection log, 2026 (internal)", "tags": ["inspection", "authentic", "market", "buying"]},
+ {"id": "F9", "claim": "A full service of a Rolex automatic movement at our workshop takes about four weeks.", "source": "Second Tick workshop service list, 2026", "tags": ["service", "servicing"]}
+]

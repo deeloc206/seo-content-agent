@@ -1,0 +1,185 @@
+{
+  "accepted": [
+    {
+      "domain": "horology-forum.example",
+      "dr": "52",
+      "monthly_traffic": "30000",
+      "topic": "watch forum",
+      "page_url": "https://horology-forum.example/guides/authentication",
+      "page_title": "Community guide to authenticating watches",
+      "contact_role": "Moderator team",
+      "links_to_competitors": "3",
+      "outbound_links_per_page": "40",
+      "notes": "",
+      "relevance": 1.0,
+      "score": 86,
+      "excluded": [],
+      "formula": "100 x (0.45 x 1.0 + 0.30 x 52/100 + 0.25 x 3/3) = 86"
+    },
+    {
+      "domain": "watchjournal-weekly.example",
+      "dr": "58",
+      "monthly_traffic": "41000",
+      "topic": "watch news",
+      "page_url": "https://watchjournal-weekly.example/resources/buying-pre-owned",
+      "page_title": "Where to buy a pre-owned watch: our resource list",
+      "contact_role": "Editor",
+      "links_to_competitors": "2",
+      "outbound_links_per_page": "22",
+      "notes": "",
+      "relevance": 1.0,
+      "score": 79,
+      "excluded": [],
+      "formula": "100 x (0.45 x 1.0 + 0.30 x 58/100 + 0.25 x 2/3) = 79"
+    },
+    {
+      "domain": "vintage-dial-club.example",
+      "dr": "38",
+      "monthly_traffic": "9000",
+      "topic": "vintage watches",
+      "page_url": "https://vintage-dial-club.example/links",
+      "page_title": "Useful links for collectors",
+      "contact_role": "Club secretary",
+      "links_to_competitors": "2",
+      "outbound_links_per_page": "18",
+      "notes": "",
+      "relevance": 1.0,
+      "score": 73,
+      "excluded": [],
+      "formula": "100 x (0.45 x 1.0 + 0.30 x 38/100 + 0.25 x 2/3) = 73"
+    },
+    {
+      "domain": "gentlemans-almanac.example",
+      "dr": "64",
+      "monthly_traffic": "120000",
+      "topic": "menswear",
+      "page_url": "https://gentlemans-almanac.example/style/first-luxury-watch",
+      "page_title": "Buying your first luxury watch",
+      "contact_role": "Style editor",
+      "links_to_competitors": "1",
+      "outbound_links_per_page": "35",
+      "notes": "",
+      "relevance": 0.7,
+      "score": 59,
+      "excluded": [],
+      "formula": "100 x (0.45 x 0.7 + 0.30 x 64/100 + 0.25 x 1/3) = 59"
+    },
+    {
+      "domain": "style-daily.example",
+      "dr": "70",
+      "monthly_traffic": "300000",
+      "topic": "lifestyle",
+      "page_url": "https://style-daily.example/gifts/watches",
+      "page_title": "The watch gift guide",
+      "contact_role": "Commerce editor",
+      "links_to_competitors": "0",
+      "outbound_links_per_page": "60",
+      "notes": "",
+      "relevance": 0.6,
+      "score": 48,
+      "excluded": [],
+      "formula": "100 x (0.45 x 0.6 + 0.30 x 70/100 + 0.25 x 0/3) = 48"
+    }
+  ],
+  "excluded": [
+    {
+      "domain": "timepiece-review.example",
+      "dr": "47",
+      "monthly_traffic": "15000",
+      "topic": "watch reviews",
+      "page_url": "https://timepiece-review.example/where-to-buy-pre-owned",
+      "page_title": "Where to buy pre-owned",
+      "contact_role": "Editor",
+      "links_to_competitors": "2",
+      "outbound_links_per_page": "25",
+      "notes": "",
+      "relevance": 1.0,
+      "score": 76,
+      "excluded": [
+        "already links to us"
+      ],
+      "formula": "100 x (0.45 x 1.0 + 0.30 x 47/100 + 0.25 x 2/3) = 76"
+    },
+    {
+      "domain": "luxury-casino-tips.example",
+      "dr": "61",
+      "monthly_traffic": "900",
+      "topic": "casino",
+      "page_url": "https://luxury-casino-tips.example/luxury",
+      "page_title": "Luxury lifestyle tips",
+      "contact_role": "Sales",
+      "links_to_competitors": "3",
+      "outbound_links_per_page": "90",
+      "notes": "sponsored posts from $150",
+      "relevance": 0.1,
+      "score": 48,
+      "excluded": [
+        "sells links or part of a network (sponsored posts from $150)",
+        "traffic 900 is low for DR 61 (possible PBN)",
+        "off-topic (casino)"
+      ],
+      "formula": "100 x (0.45 x 0.1 + 0.30 x 61/100 + 0.25 x 3/3) = 48"
+    },
+    {
+      "domain": "best-watch-deals-2026.example",
+      "dr": "55",
+      "monthly_traffic": "300",
+      "topic": "deals",
+      "page_url": "https://best-watch-deals-2026.example/write-for-us",
+      "page_title": "Write for us",
+      "contact_role": "Owner",
+      "links_to_competitors": "4",
+      "outbound_links_per_page": "140",
+      "notes": "guest post price list on request",
+      "relevance": 0.1,
+      "score": 46,
+      "excluded": [
+        "sells links or part of a network (guest post price list on request)",
+        "140 outbound links per page",
+        "traffic 300 is low for DR 55 (possible PBN)",
+        "off-topic (deals)"
+      ],
+      "formula": "100 x (0.45 x 0.1 + 0.30 x 55/100 + 0.25 x 3/3) = 46"
+    },
+    {
+      "domain": "link-network-hub.example",
+      "dr": "50",
+      "monthly_traffic": "120",
+      "topic": "general",
+      "page_url": "https://link-network-hub.example/watches",
+      "page_title": "Watches",
+      "contact_role": "Owner",
+      "links_to_competitors": "5",
+      "outbound_links_per_page": "110",
+      "notes": "part of a network of 40 sites",
+      "relevance": 0.1,
+      "score": 44,
+      "excluded": [
+        "sells links or part of a network (part of a network of 40 sites)",
+        "110 outbound links per page",
+        "traffic 120 is low for DR 50 (possible PBN)",
+        "off-topic (general)"
+      ],
+      "formula": "100 x (0.45 x 0.1 + 0.30 x 50/100 + 0.25 x 3/3) = 44"
+    },
+    {
+      "domain": "crypto-gadget-news.example",
+      "dr": "45",
+      "monthly_traffic": "2200",
+      "topic": "crypto",
+      "page_url": "https://crypto-gadget-news.example/watch",
+      "page_title": "Smart watch news",
+      "contact_role": "Editor",
+      "links_to_competitors": "0",
+      "outbound_links_per_page": "30",
+      "notes": "",
+      "relevance": 0.1,
+      "score": 18,
+      "excluded": [
+        "traffic 2,200 is low for DR 45 (possible PBN)",
+        "off-topic (crypto)"
+      ],
+      "formula": "100 x (0.45 x 0.1 + 0.30 x 45/100 + 0.25 x 0/3) = 18"
+    }
+  ]
+}

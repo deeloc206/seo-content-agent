@@ -1,0 +1,20 @@
+[
+ {"id": "q-101", "outlet": "The Weekend Ledger", "journalist": "R. Okafor", "topic": "Luxury goods",
+  "query": "How can buyers tell whether a second-hand luxury watch is genuine? Looking for experts who authenticate watches to share the checks they do and the red flags they see.",
+  "requirements": "Experts who inspect or authenticate pre-owned watches. Name, title and company.", "deadline": "2026-12-27T18:00:00+00:00"},
+ {"id": "q-102", "outlet": "Money Matters Monthly", "journalist": "J. Lindqvist", "topic": "Personal finance",
+  "query": "Are luxury watches a good investment in 2027? Seeking comment on returns compared with stocks.",
+  "requirements": "Must be a certified financial adviser (FCA regulated).", "deadline": "2027-01-03T12:00:00+00:00"},
+ {"id": "q-103", "outlet": "Bridal Today", "journalist": "S. Mehta", "topic": "Weddings",
+  "query": "Engagement ring trends for 2027: what are couples choosing?",
+  "requirements": "Jewellers and ring designers.", "deadline": "2027-01-08T09:00:00+00:00"},
+ {"id": "q-104", "outlet": "Home & Hobby", "journalist": "T. Brandt", "topic": "Hobbies",
+  "query": "What does a watch service involve and how often should a mechanical watch be serviced? Need a watchmaker.",
+  "requirements": "Watchmakers or service centres.", "deadline": "2026-12-26T09:00:00+00:00"},
+ {"id": "q-105", "outlet": "Gift Hound", "journalist": "P. Ward", "topic": "Shopping",
+  "query": "Last-minute gift guide: best pre-owned watches under 1,000 pounds.",
+  "requirements": "Retailers of watches.", "deadline": "2026-12-26T14:00:00+00:00"},
+ {"id": "q-106", "outlet": "Retail Week Review", "journalist": "A. Novak", "topic": "Retail",
+  "query": "How did the pre-owned watch market change in 2026? Looking for marketplaces with data on prices, demand and buyer behaviour.",
+  "requirements": "Marketplaces or dealers with their own sales data.", "deadline": "2027-01-05T17:00:00+00:00"}
+]

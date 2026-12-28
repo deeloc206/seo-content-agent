@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./data/**)",
+      "Read(./out/**)",
+      "Read(./tools/**)",
+      "Write(./out/**)",
+      "Edit(./out/**)",
+      "Bash(python3 -m tools.cli find-topics)",
+      "Bash(python3 -m tools.cli style)",
+      "Bash(python3 -m tools.cli draft:*)",
+      "Bash(python3 -m tools.cli check:*)",
+      "Bash(python3 -m tools.cli queue-post:*)",
+      "Bash(python3 -m tools.cli carousel:*)",
+      "Bash(python3 -m tools.cli outreach:*)",
+      "Bash(python3 -m tools.cli haro)",
+      "Bash(python3 -m tools.cli queue list)",
+      "Bash(python3 -m tools.cli export:*)",
+      "Bash(python3 -m pytest:*)"
+    ],
+    "deny": [
+      "Bash(python3 -m tools.cli queue approve:*)",
+      "Bash(python3 -m tools.cli queue reject:*)",
+      "Bash(git push:*)",
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "Bash(npm publish:*)",
+      "Write(./data/**)",
+      "Edit(./data/**)",
+      "Read(./.env)",
+      "Read(./secrets/**)"
+    ],
+    "ask": [
+      "WebFetch",
+      "WebSearch"
+    ]
+  }
+}
